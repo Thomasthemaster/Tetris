@@ -17,6 +17,7 @@ The snake starts off in the same position and direction. You use the joystick to
 - High Score (stored on EEPROM, so data saves through turning off power to the Nano)
 - Next piece displayed on reserved top matrix
 - Fall-faster feature-activated by pressing built-in pushbutton on the joystick
+- Ability to mute the background music
 
 ---
 
@@ -60,8 +61,10 @@ A Wire Pinout Table has been also been made for ease of creating this project yo
 | Joystick `VRx` | `A6` | Input |
 | Joystick `VRy` | `A7` | Input |
 | Joystick `SW` | `D2` | Input |
-| Pushbutton Leg 1 | `GND` | Ground |
-| Pushbutton Leg 2 | `A3` | Connection |
+| Pushbutton #1 (Restart) Leg 1 | `GND` | Ground |
+| Pushbutton #1 (Restart) Leg 2 | `A3` | Connection |
+| Pushbutton #2 (Mute) Leg 1 | `GND` | Ground |
+| Pushbutton #2 (Mute) Leg 2 | `A2` | Connection |
 | Passive Buzzer `+` | `A0` | Connection |
 | Passive Buzzer `-` | GND | Ground |
 
@@ -77,7 +80,7 @@ Below is the schematic generated in Tinkercad:
 
 ### 🕹️ Wokwi Simulation
 
-[Click here to open the simulation](https://wokwi.com/projects/482810818510279681)
+[Click here to open the simulation](https://wokwi.com/projects/482905125715682305)
 
 ## 🖼️ Project Photo
 
